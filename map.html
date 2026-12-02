@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#005b32">
+    <title>Building 2 Map | Christ the Saviour Medical Center</title>
+    <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="kiosk.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="kiosk-page" data-page="map">
+    <header class="kiosk-topbar"><div class="kiosk-topbar-inner">
+        <a class="brand-lockup" href="index.html"><img src="LOGOCLRBG.png" alt=""><span class="brand-name"><strong>CHRIST THE SAVIOUR</strong><span>MEDICAL CENTER, INC.</span></span></a>
+        <nav class="kiosk-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="hospital.html">Hospital</a><a href="queuing.html">Patient Queue</a><a class="active" href="map.html">Find Your Way</a><a href="faq.html">Help &amp; Inquiries</a></nav>
+    </div></header>
+    <main class="kiosk-main map-main">
+        <section class="page-hero map-hero"><span class="eyebrow">Building 2 · 5 floors</span><h1>Find your way around.</h1><p>Choose a room for step-by-step directions from the kiosk. Follow the ground-floor route to the elevator or ramp, then continue on your destination floor.</p><div class="map-start-chip"><span class="map-start-dot"></span><span><strong>Starting point</strong><br>Kiosk near Reception · Ground Floor</span><span class="assumed-tag">ASSUMED</span></div></section>
+        <div class="map-workspace">
+            <aside class="map-sidebar card">
+                <div class="map-side-heading"><span class="section-kicker">Choose a destination</span><h2>Where do you need to go?</h2><p>Type a room name or choose one from the list. You can also tap a room on the map.</p></div>
+                <label class="map-search"><span aria-hidden="true">⌕</span><input id="destination-search" type="search" placeholder="Search rooms, departments, or floors" autocomplete="off"><button id="clear-search" type="button" aria-label="Clear search" hidden>×</button></label>
+                <div class="map-list-meta"><span id="destination-count">Destinations</span><span>Building 2</span></div>
+                <div id="destination-list" class="destination-list" role="listbox" aria-label="Ground floor destinations"></div>
+                <div class="note-box map-location-note">This concept places the kiosk beside Reception. Confirm its final physical location before deployment.</div>
+            </aside>
+
+            <section class="map-main-panel">
+                <div class="floor-switcher card"><div><span class="section-kicker">Building 2</span><strong>Choose a floor</strong></div><nav id="floor-tabs" class="floor-tabs" aria-label="Building floors"></nav></div>
+                <div class="map-toolbar card">
+                    <div class="map-toolbar-title"><span class="map-live-indicator"></span><span>Interactive floor map</span><span id="active-floor-label" class="map-floor-pill">GROUND FLOOR</span></div>
+                    <div class="map-controls" aria-label="Map controls">
+                        <button id="map-view-toggle" class="map-control-button view-toggle" type="button" aria-pressed="true">3D View</button>
+                        <span class="map-control-separator"></span>
+                        <button id="zoom-out" class="map-control-button zoom-control" type="button" aria-label="Zoom out">−</button>
+                        <span id="zoom-level" class="zoom-level">100%</span>
+                        <button id="zoom-in" class="map-control-button zoom-control" type="button" aria-label="Zoom in">+</button>
+                        <button id="zoom-reset" class="map-control-button reset-control" type="button">Reset</button>
+                    </div>
+                </div>
+                <div class="map-viewport-shell card">
+                    <div id="map-viewport" class="map-viewport is-3d">
+                        <div class="map-pan-layer" id="map-pan-layer">
+                        <svg id="map-svg" viewBox="0 0 1280 720" role="img" aria-label="Interactive 3D-style Building 2 floor plan"></svg>
+                        </div>
+                    </div>
+                    <div class="map-compass" aria-label="North is up"><span>N</span><span class="compass-arrow">↑</span></div>
+                    <div class="map-gesture-hint">Drag to pan · zoom to explore</div>
+                    <div class="map-legend"><span><i class="legend-kiosk"></i><span id="start-legend-text">Kiosk</span></span><span><i class="legend-destination"></i>Destination</span><span><i class="legend-route"></i>Route</span></div>
+                </div>
+                <section class="route-panel card" id="route-panel" aria-live="polite">
+                    <div class="route-empty" id="route-empty"><span class="route-empty-icon" aria-hidden="true">↗</span><div><strong>Your route will appear here</strong><p>Select a room from the list or tap one on the map.</p></div></div>
+                    <div id="route-details" hidden><div class="route-details-heading"><div><span class="section-kicker">Your route</span><h2 id="route-destination-name">Destination</h2></div><button class="route-clear-button" id="clear-route" type="button">Clear route</button></div>
+                        <section id="interfloor-route" class="interfloor-route" hidden><div class="interfloor-heading"><strong>Travel between floors</strong><span>Choose your vertical route</span></div><div class="transfer-options"><button type="button" data-transfer-mode="elevator" class="active">Elevator</button><button type="button" data-transfer-mode="ramp">Ramp</button></div><div class="floor-route-steps"><button type="button" data-show-floor="1" id="show-ground-route">1 · Ground floor path</button><div class="floor-transfer-copy" id="floor-transfer-copy">Take the elevator to your destination floor.</div><button type="button" data-show-floor="5" id="show-destination-route">5 · Destination floor path</button></div></section>
+                        <ol class="route-directions" id="route-directions"></ol>
+                    </div>
+                </section>
+                <p class="map-disclaimer">The ground floor is a new concept layout with wide connecting hallways. Floors 2–5 use the supplied upper-floor layout with room numbers adjusted by floor. Laundry appears only on Floor 5; the matching space remains open on Floors 2–4. Confirm room labels and connector locations on site. The diagram is not to scale.</p>
+            </section>
+        </div>
+    </main>
+    <footer class="kiosk-footer"><span>Together for a Healthier Tomorrow</span><span><a href="index.html">Home</a> &nbsp;·&nbsp; <a href="staff.html">Staff portal</a></span></footer>
+    <script src="kiosk.js"></script>
+    <script src="map.js"></script>
+</body>
+</html>

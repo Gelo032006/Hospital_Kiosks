@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#005b32">
+    <title>About Our Hospital | Christ the Saviour Medical Center</title>
+    <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="kiosk.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="kiosk-page" data-page="hospital">
+    <header class="kiosk-topbar"><div class="kiosk-topbar-inner">
+        <a class="brand-lockup" href="index.html"><img src="LOGOCLRBG.png" alt=""><span class="brand-name"><strong>CHRIST THE SAVIOUR</strong><span>MEDICAL CENTER, INC.</span></span></a>
+        <nav class="kiosk-nav" aria-label="Main navigation"><a href="index.html">Home</a><a class="active" href="hospital.html">Hospital</a><a href="queuing.html">Patient Queue</a><a href="faq.html">Help &amp; Inquiries</a></nav>
+    </div></header>
+    <main class="kiosk-main">
+        <section class="page-hero"><span class="eyebrow">About our hospital</span><h1>Care for every step<br>of your health journey.</h1>
+            <p id="hospital-description">Christ the Saviour Medical Center, Inc. brings together outpatient, diagnostic, surgical, and hospital services to support patients and families.</p>
+            <div class="hero-actions"><a class="btn btn-light" href="#services">Explore services <span aria-hidden="true">↓</span></a><a class="btn btn-outline" href="faq.html">Contact &amp; inquiries</a></div>
+        </section>
+        <div class="section-heading"><div><span class="section-kicker">A little about us</span><h2 id="hospital-name-display">Christ the Saviour Medical Center, Inc.</h2></div></div>
+        <div class="content-grid">
+            <article class="card card-pad span-5"><div class="card-label">Our hospital</div><h3>Healing. Caring. Serving.</h3><p id="hospital-about">Our team provides a range of medical, diagnostic, and inpatient services for the community. Please contact the appropriate department for service details and appointments.</p></article>
+            <article class="card card-pad span-4"><div class="card-label">Address</div><h3>Visit us</h3><p class="detail-value" id="hospital-address">126 Gualberto Avenue, Barangay Poblacion A, Rosario, 4225 Batangas</p></article>
+            <article class="card card-pad span-3"><div class="card-label">General contact</div><h3>Get in touch</h3><p class="detail-value" id="hospital-contact">General contact information has not been provided.</p></article>
+        </div>
+        <div class="section-heading" id="services"><div><span class="section-kicker">Care and services</span><h2>Find the service you need</h2><p>Browse the hospital's outpatient clinics, diagnostics, surgeries, and patient facilities.</p></div></div>
+        <div class="service-grid" id="service-groups"></div>
+        <div class="section-heading"><div><span class="section-kicker">Appointments &amp; visiting</span><h2>Department contacts</h2><p>Call the service directly for appointment availability and preparation instructions.</p></div></div>
+        <section class="card card-pad"><div class="contact-grid" id="hospital-contacts"></div></section>
+        <div class="section-heading"><div><span class="section-kicker">Operating hours</span><h2>When to visit</h2></div></div>
+        <section class="card card-pad"><div class="contact-grid" id="hospital-hours"></div></section>
+        <div class="notice-box" style="margin-top:18px">General hospital address, main contact details, and additional department schedules were not included in the supplied information. Please check with hospital staff for these details.</div>
+    </main>
+    <footer class="kiosk-footer"><span>Together for a Healthier Tomorrow</span><span><a href="index.html">Home</a> &nbsp;·&nbsp; <a href="staff.html">Staff portal</a></span></footer>
+    <script src="kiosk.js"></script>
+</body>
+</html>

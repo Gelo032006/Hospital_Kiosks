@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#004d2b">
+    <title>Staff Management | Christ the Saviour Medical Center</title>
+    <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="kiosk.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="staff-shell" data-page="staff">
+    <header class="staff-header"><a class="brand-lockup" href="index.html"><img src="LOGOCLRBG.png" alt=""><span class="brand-name"><strong>CHRIST THE SAVIOUR</strong><span>STAFF MANAGEMENT</span></span></a><a class="btn btn-outline btn-small" href="index.html">← Back to kiosk</a></header>
+    <main id="staff-login" class="staff-login">
+        <section class="page-hero"><span class="eyebrow">Staff portal</span><h1>Manage kiosk information.</h1><p>Update the OPD queue, hospital details, service directory, appointment contacts, FAQs, and hiring announcements.</p></section>
+        <div class="login-options">
+            <article class="login-card"><div class="card-label">Staff access</div><h2>Staff Login</h2><p>Open queue tools to update the currently serving OPD number and estimated wait interval.</p><button class="btn" type="button" data-login="staff">Continue as staff →</button></article>
+            <article class="login-card"><div class="card-label">Full access</div><h2>Admin Login</h2><p>Open all prototype management tools for hospital content, services, contacts, FAQs, and job announcements.</p><button class="btn" type="button" data-login="admin">Continue as admin →</button></article>
+        </div>
+        <div class="notice-box staff-login-note">This is a front-end prototype. Account authentication and server-side access controls are not connected; do not enter real credentials or patient information.</div>
+    </main>
+    <div id="staff-dashboard" hidden>
+        <div class="staff-layout">
+            <aside class="staff-sidebar"><p id="staff-role-label">Workspace</p><nav class="staff-tabs" id="staff-tabs" aria-label="Management sections"></nav></aside>
+            <main class="staff-main"><div style="display:flex;justify-content:space-between;align-items:center;gap:15px"><div><h1 id="staff-heading">Dashboard</h1><p id="staff-subheading">Manage kiosk information.</p></div><button class="btn btn-outline btn-small" id="staff-logout" type="button">Log out</button></div><div id="staff-panel"></div></main>
+        </div>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="kiosk.js"></script>
+</body>
+</html>

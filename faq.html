@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#005b32">
+    <title>Help &amp; Inquiries | Christ the Saviour Medical Center</title>
+    <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="kiosk.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="kiosk-page" data-page="inquiry">
+    <header class="kiosk-topbar"><div class="kiosk-topbar-inner">
+        <a class="brand-lockup" href="index.html"><img src="LOGOCLRBG.png" alt=""><span class="brand-name"><strong>CHRIST THE SAVIOUR</strong><span>MEDICAL CENTER, INC.</span></span></a>
+        <nav class="kiosk-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="hospital.html">Hospital</a><a href="queuing.html">Patient Queue</a><a class="active" href="faq.html">Help &amp; Inquiries</a></nav>
+    </div></header>
+    <main class="kiosk-main">
+        <section class="page-hero"><span class="eyebrow">We're here to help</span><h1>Answers, appointments<br>and opportunities.</h1><p>Find common hospital information, contact details for appointments, and current job opportunity information.</p><div class="hero-actions"><a class="btn btn-light" href="#faq-section">Browse FAQs <span aria-hidden="true">↓</span></a><a class="btn btn-outline" href="#careers">View job opportunities</a></div></section>
+        <div class="section-heading" id="faq-section"><div><span class="section-kicker">Frequently asked questions</span><h2>How can we help?</h2><p>Search for a question, or open a topic to see the answer.</p></div></div>
+        <div class="faq-layout">
+            <section><label class="faq-search" aria-label="Search frequently asked questions"><span aria-hidden="true">⌕</span><input id="faq-search-input" type="search" placeholder="Search services, queue, appointments…"></label><div id="faq-list"></div></section>
+            <aside>
+                <article class="card card-pad"><div class="card-label">Appointment contacts</div><h3>Call the service team</h3><div class="contact-grid" style="grid-template-columns:1fr" id="inquiry-contacts"></div></article>
+                <article class="card card-pad" style="margin-top:14px"><div class="card-label">Need directions?</div><h3>Find Building 2 rooms</h3><p>Use Find Your Way to route between the ground floor and Floors 2–5. For other buildings or locations not shown, please ask a hospital staff member.</p><a class="btn btn-small" href="map.html" style="margin-top:14px">Open Building 2 map</a></article>
+                <article class="card card-pad" style="margin-top:14px"><div class="card-label">OPD queue</div><h3>Check a queue number</h3><p>See the number currently being served and enter your assigned OPD number for an estimated wait.</p><a class="btn btn-small" href="queuing.html" style="margin-top:14px">Open patient queue</a></article>
+            </aside>
+        </div>
+        <div class="section-heading" id="careers"><div><span class="section-kicker">Join our team</span><h2>Job opportunities</h2><p>These roles were listed in the information provided. Please confirm current vacancies and deadlines with the HR Department.</p></div></div>
+        <div class="content-grid">
+            <section class="span-7"><div id="job-opportunities"></div></section>
+            <section class="span-5">
+                <article class="card card-pad"><div class="card-label">Hiring announcements</div><h3>Current announcements</h3><div id="hiring-announcements"></div><div class="note-box" style="margin-top:13px">Announcement dates, deadlines, descriptions, departments, and hiring statuses were not included. Contact HR to confirm which positions are currently open.</div></article>
+                <article class="card card-pad" style="margin-top:14px"><div class="card-label">How to apply</div><h3>Application instructions</h3><ol class="steps" id="application-instructions"></ol></article>
+            </section>
+        </div>
+        <div class="section-heading"><div><span class="section-kicker">Human resources</span><h2>HR contact information</h2></div></div>
+        <section class="card card-pad"><div class="contact-grid" id="hr-contact-details"></div><div class="notice-box" style="margin-top:14px">HR phone number, email, office location, document checklist, and application follow-up schedule were not provided. Please inquire at the hospital's HR Department.</div></section>
+    </main>
+    <footer class="kiosk-footer"><span>Together for a Healthier Tomorrow</span><span><a href="index.html">Home</a> &nbsp;·&nbsp; <a href="staff.html">Staff portal</a></span></footer>
+    <script src="kiosk.js"></script>
+</body>
+</html>

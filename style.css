@@ -1,0 +1,534 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #eeeeee;
+}
+
+.homepage {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    min-height: 100vh;
+    margin: 0 auto;
+    background-color: #f5ebcf;
+    overflow: hidden;
+}
+
+
+/* CENTERED HOSPITAL HEADER */
+.hospital-header {
+    position: absolute;
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: max-content;
+    z-index: 10;
+}
+
+/* HOSPITAL LOGO */
+.hospital-logo img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
+/* HOSPITAL NAME */
+.hospital-name {
+    text-align: left;
+}
+
+.hospital-name h1 {
+    font-size: 25px;
+    font-weight: 800;
+    color: #005b32;
+    margin: 0 0 1px;
+    line-height: 1.1;
+}
+
+.hospital-name h2 {
+    font-size: 25px;
+    font-weight: 700;
+    color: #005b32;
+    margin: 0;
+    line-height: 1.1;
+}
+
+.hospital-name p {
+    font-size: 14px;
+    font-style: italic;
+    color: #005b32;
+    margin-top: 4px;
+    text-align: right;
+}
+
+
+/* ==============================
+   HOSPITAL BANNER
+============================== */
+
+.hospital-banner {
+    width: 100%;
+    height: 55vh;
+    min-height: 400px;
+    overflow: visible;
+    position: relative;
+    border-radius: 0 0 45% 8%;
+}
+
+.hospital-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    object-position: center 90%;
+
+    display: block;
+}
+
+/* RIBBON BORDER DESIGN */
+.hospital-banner::before {
+    content: "";
+    position: absolute;
+
+    bottom: -25px;
+    left: 0;
+
+    width: 100%;
+    height: 35px;
+
+    background-color: #008044;
+
+    border-radius: 0 0 45% 8%;
+    z-index: -1;
+}
+
+.hospital-banner::after {
+    content: "";
+    position: absolute;
+
+    bottom: -38px;
+    left: 0;
+
+    width: 100%;
+    height: 20px;
+
+    background-color: #004d2b;
+
+    border-radius: 0 0 45% 8%;
+    z-index: -2;
+}
+
+/* Decorative green ribbon */
+.hospital-banner::after {
+    content: "";
+    position: absolute;
+
+    left: 0;
+    bottom: -12px;
+
+    width: 100%;
+    height: 12px;
+
+    background-color: #006b3b;
+
+    border-radius: 0 0 45% 8%;
+}
+
+
+/* ==============================
+   QUEUE INFORMATION
+============================== */
+
+.queue-information {
+    position: absolute;
+    top: 170px; /* moved down from 135px */
+    right: 12px;
+
+    width: 210px; /* slightly wider */
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    z-index: 4;
+}
+
+.date-time {
+    background-color: #fff8e7;
+    border: 1px solid #008044;
+    border-radius: 16px;
+    padding: 18px;
+    text-align: center;
+}
+
+.date-time p {
+    font-size: 18px;
+    font-weight: 600;
+    color: #006b3b;
+}
+
+.date-time h2 {
+    font-size: 34px;
+    color: #005b32;
+    margin: 5px 0;
+}
+
+.queue-display {
+    background-color: #fff8e7;
+    border: 2px solid #006b3b;
+    border-radius: 15px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.queue-display h3 {
+    background-color: #006b3b;
+    color: white;
+    font-size: 16px;
+    padding: 11px;
+    margin: 0;
+}
+
+.queue-display h1 {
+    font-size: 46px;
+    color: #004d2b;
+    margin: 14px 0 7px;
+}
+
+
+/* ==============================
+   NAVIGATION MENU
+============================== */
+
+.navigation-menu {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 16px;
+
+    padding: 35px 25px 90px;
+}
+
+.menu-button {
+    height: 140px;
+
+    background-color: #f8f0d4;
+    border: 2px solid #008044;
+    border-radius: 13px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 5px;
+
+    color: #005b32;
+    font-family: 'Poppins', sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.menu-button:hover {
+    background-color: #dcefcf;
+    transform: scale(1.03);
+}
+
+.menu-icon {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+.hospital-footer {
+    position: absolute;
+    bottom: 0;
+
+    width: 100%;
+    height: 45px;
+
+    background-color: #005b32;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hospital-footer p {
+    color: white;
+    font-size: 9px;
+    font-style: italic;
+}
+
+
+/* ==============================
+   RESPONSIVE SETTINGS
+============================== */
+
+@media (max-width: 350px) {
+
+    .hospital-name h1 {
+        font-size: 12px;
+    }
+
+    .hospital-name h2 {
+        font-size: 11px;
+    }
+
+    .navigation-menu {
+        padding-left: 15px;
+        padding-right: 15px;
+        gap: 10px;
+    }
+
+    .menu-button {
+        font-size: 11px;
+    }
+}
+
+
+@media screen and (min-width: 600px) {
+    .hospital-banner {
+        height: 55vh;
+        min-height: 400px;
+    }
+}
+
+@media screen and (min-width: 900px) {
+    .hospital-banner {
+        height: 60vh;
+    }
+}
+
+/* ==============================
+   HOSPITAL RIBBON DESIGN
+============================== */
+
+.hospital-ribbon {
+    position: relative;
+    width: 100%;
+    height: clamp(85px, 14vw, 150px);
+
+    margin-top: -85px;
+
+    z-index: 5;
+    pointer-events: none;
+}
+
+.hospital-ribbon svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    transform: scaleX(-1);
+}
+
+/* ==============================
+   RESET LEAF CORNERS
+============================== */
+
+.leaf-corner {
+    position: absolute;
+    top: 0;
+    width: 180px;
+    height: 180px;
+    z-index: 4;
+    pointer-events: none;
+}
+
+.leaf-left {
+    left: 0;
+    transform: scaleX(-1);
+}
+
+.leaf-right {
+    right: 0;
+    transform: scaleX(1);
+}
+
+/* BASE LEAF */
+.leaf {
+    position: absolute;
+    width: 115px;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.18));
+}
+
+/* LEAF 1 - POINTING DOWN */
+.leaf-down {
+    top: 10px;
+    left: 85px;
+    transform: rotate(60deg);
+    z-index: 1;
+}
+
+/* LEAF 2 - POINTING RIGHT */
+.leaf-right-facing {
+    top: -60px;
+    left: 30px;
+    transform: rotate(150deg);
+    z-index: 2;
+}
+
+/* LEAF 3 - POINTING 45 DEGREE DOWN-RIGHT */
+.leaf-diagonal {
+    top: 5px;
+    left: 20px;
+    transform: rotate(110deg);
+    z-index: 3;
+}
+
+@media (max-width: 500px) {
+
+    .leaf-corner {
+        width: 120px;
+        height: 120px;
+    }
+
+    .leaf {
+        width: 80px;
+    }
+
+    .leaf-down {
+        top: -10px;
+        left: -15px;
+    }
+
+    .leaf-right-facing {
+        top: 0;
+        left: 30px;
+    }
+
+    .leaf-diagonal {
+        top: 25px;
+        left: 10px;
+    }
+}
+
+/* Animated feature popup opened from the homepage */
+.feature-modal[hidden] { display: none; }
+.feature-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: clamp(10px, 2.5vw, 34px);
+    font-family: 'Poppins', sans-serif;
+}
+.feature-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 49, 28, .66);
+    backdrop-filter: blur(7px);
+    animation: featureFadeIn .24s ease both;
+}
+.feature-modal-window {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    width: min(1220px, 100%);
+    height: min(900px, 94vh);
+    overflow: hidden;
+    border: 2px solid rgba(255, 248, 231, .94);
+    border-radius: 25px;
+    background: #fff8e7;
+    box-shadow: 0 28px 90px rgba(0, 32, 17, .42);
+    transform-origin: 50% 65%;
+    animation: featurePopIn .38s cubic-bezier(.2,.8,.25,1.15) both;
+}
+.feature-modal-header {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: minmax(130px, 1fr) minmax(180px, 2fr) minmax(130px, 1fr);
+    align-items: center;
+    gap: 16px;
+    min-height: 82px;
+    padding: 12px clamp(14px, 3vw, 32px);
+    background: linear-gradient(110deg, #004d2b, #006b3b 66%, #008044);
+    color: #fff;
+}
+.feature-back-button {
+    display: inline-flex;
+    align-items: center;
+    justify-self: start;
+    gap: 9px;
+    min-height: 42px;
+    padding: 9px 14px;
+    border: 1px solid rgba(255, 248, 231, .52);
+    border-radius: 12px;
+    background: rgba(255, 248, 231, .1);
+    color: #fff8e7;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s ease, transform .2s ease;
+}
+.feature-back-button:hover { background: rgba(255,248,231,.2); transform: translateX(-2px); }
+.feature-back-button span:first-child { font-size: 20px; line-height: 1; }
+.feature-modal-heading { text-align: center; }
+.feature-modal-kicker { display: block; margin-bottom: 3px; color: #f6d88d; font-size: 9px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
+.feature-modal-heading h2 { margin: 0; color: #fff8e7; font-size: clamp(17px, 2.4vw, 26px); font-weight: 800; line-height: 1.15; }
+.feature-modal-mark { justify-self: end; color: #f6d88d; font-size: 27px; animation: featureTwinkle 2.2s ease-in-out infinite; }
+.feature-modal-content { position: relative; flex: 1; min-height: 0; background: #f2f5ed; }
+.feature-modal-content iframe { display: block; width: 100%; height: 100%; border: 0; background: #f2f5ed; animation: featureContentIn .4s .1s ease both; }
+.feature-modal-content iframe[hidden] { display: none; }
+body.feature-modal-open { overflow: hidden; }
+
+@keyframes featureFadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes featurePopIn { from { opacity: 0; transform: translateY(26px) scale(.94); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes featureContentIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes featureTwinkle { 0%,100% { opacity: .65; transform: scale(.92) rotate(-8deg); } 50% { opacity: 1; transform: scale(1.08) rotate(8deg); } }
+@keyframes homepageReveal { from { opacity: 0; filter: blur(4px); } to { opacity: 1; filter: blur(0); } }
+.homepage .hospital-header { animation: homepageReveal .6s .03s ease both; }
+.homepage .hospital-banner { animation: homepageReveal .65s .08s ease both; }
+.homepage .hospital-ribbon { animation: homepageReveal .55s .16s ease both; }
+.homepage .queue-information { animation: homepageReveal .55s .2s ease both; }
+.homepage .date-time,.homepage .queue-display { animation: homepageReveal .5s .27s ease both; }
+.homepage .menu-button { animation: homepageReveal .48s .2s ease both; }
+.homepage .menu-button:nth-child(2) { animation-delay: .29s; }
+.homepage .menu-button:nth-child(3) { animation-delay: .38s; }
+.homepage .menu-button:nth-child(4) { animation-delay: .47s; }
+.homepage .hospital-footer { animation: homepageReveal .55s .5s ease both; }
+
+@media (max-width: 560px) {
+    .feature-modal { padding: 8px; }
+    .feature-modal-window { width: 100%; height: 96vh; border-radius: 19px; }
+    .feature-modal-header { grid-template-columns: auto 1fr; gap: 9px; min-height: 75px; padding: 10px; }
+    .feature-modal-heading { text-align: left; }
+    .feature-modal-kicker { font-size: 7px; }
+    .feature-back-button { min-height: 39px; padding: 8px 9px; gap: 5px; font-size: 10px; }
+    .feature-back-button span:first-child { font-size: 17px; }
+    .feature-modal-mark { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .feature-modal *, .feature-modal *::before, .feature-modal *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+    .homepage .hospital-header,.homepage .hospital-banner,.homepage .hospital-ribbon,.homepage .queue-information,.homepage .date-time,.homepage .queue-display,.homepage .menu-button,.homepage .hospital-footer { animation:none!important; }
+}

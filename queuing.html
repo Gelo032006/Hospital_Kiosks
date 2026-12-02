@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#005b32">
+    <title>OPD Queue | Christ the Saviour Medical Center</title>
+    <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="kiosk.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="kiosk-page" data-page="queue">
+    <header class="kiosk-topbar"><div class="kiosk-topbar-inner">
+        <a class="brand-lockup" href="index.html"><img src="LOGOCLRBG.png" alt=""><span class="brand-name"><strong>CHRIST THE SAVIOUR</strong><span>MEDICAL CENTER, INC.</span></span></a>
+        <nav class="kiosk-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="hospital.html">Hospital</a><a class="active" href="queuing.html">Patient Queue</a><a href="faq.html">Help &amp; Inquiries</a></nav>
+    </div></header>
+    <main class="kiosk-main">
+        <section class="page-hero"><span class="eyebrow">Outpatient Department</span><h1>Check your place<br>in the OPD queue.</h1><p>Enter the queue number given to you by OPD staff to see its current status and an estimated wait.</p><div class="hero-actions"><a class="btn btn-light" href="#check-queue">Check my queue <span aria-hidden="true">↓</span></a><a class="btn btn-outline" href="faq.html">Queue help</a></div></section>
+        <div class="section-heading"><div><span class="section-kicker">Live queue board</span><h2>Outpatient Department</h2><p>Queue information is updated by OPD staff.</p></div></div>
+        <div class="queue-layout">
+            <section class="card queue-now"><div class="card-label">Currently serving</div><div class="queue-number" id="queue-serving">A-017</div><p>Please listen for your number and follow staff instructions.</p><div class="queue-updated">Last updated <span id="queue-updated">—</span></div></section>
+            <section class="card card-pad queue-form" id="check-queue"><div class="card-label">Your queue status</div><h3>Check your estimated wait</h3><p style="margin:0 0 18px;color:var(--muted);font-size:13px;line-height:1.7">Use the number printed or provided by OPD staff.</p>
+                <form id="queue-check-form"><label for="queue-number-input">Your queue number</label><input id="queue-number-input" name="queueNumber" type="text" placeholder="For example, A-024" autocomplete="off" required><button class="btn" style="width:100%;margin-top:12px" type="submit">Check queue status</button></form>
+                <div class="queue-result" id="queue-result" aria-live="polite"></div><p style="margin-top:15px;color:var(--muted);font-size:10px">Estimated waits are approximate. Actual wait times may change based on patient needs and clinic activity.</p>
+            </section>
+        </div>
+        <div class="section-heading"><div><span class="section-kicker">What to expect</span><h2>How OPD queuing works</h2></div></div>
+        <div class="content-grid">
+            <section class="card card-pad span-7"><ol class="steps"><li>OPD staff give patients a queue number.</li><li>Staff update the number currently being served.</li><li>The current number appears on the kiosk and waiting-area display.</li><li>Enter your queue number above to view your estimated wait.</li></ol></section>
+            <section class="card card-pad span-5"><div class="card-label">Waiting area display</div><h3>Second monitor</h3><p>Open the large-format queue board on a nearby display.</p><a class="btn" href="display.html" target="_blank" rel="noopener" style="margin-top:16px">Open second monitor view ↗</a></section>
+        </div>
+    </main>
+    <footer class="kiosk-footer"><span>Together for a Healthier Tomorrow</span><span><a href="index.html">Home</a> &nbsp;·&nbsp; <a href="staff.html">Staff portal</a></span></footer>
+    <script src="kiosk.js"></script>
+</body>
+</html>

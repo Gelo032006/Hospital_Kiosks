@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Christ the Saviour Medical Center</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- MAIN HOMEPAGE -->
+    <main class="homepage">
+
+        <!-- TOP LEFT LEAF CLUSTER -->
+        <div class="leaf-corner leaf-left">
+            <img src="LEAFCLRBG.png" class="leaf leaf-down" alt="">
+            <img src="LEAFCLRBG.png" class="leaf leaf-right-facing" alt="">
+            <img src="LEAFCLRBG.png" class="leaf leaf-diagonal" alt="">
+        </div>
+
+        <!-- TOP RIGHT LEAF CLUSTER -->
+        <div class="leaf-corner leaf-right">
+            <img src="LEAFCLRBG.png" class="leaf leaf-down" alt="">
+            <img src="LEAFCLRBG.png" class="leaf leaf-right-facing" alt="">
+            <img src="LEAFCLRBG.png" class="leaf leaf-diagonal" alt="">
+        </div>
+
+        <!-- HEADER -->
+        <header class="hospital-header">
+
+            <div class="hospital-logo">
+                <img src="LOGOCLRBG.png" alt="Hospital Logo">
+            </div>
+
+            <div class="hospital-name">
+                <h1>CHRIST THE SAVIOUR</h1>
+                <h2>MEDICAL CENTER, INC.</h2>
+                <p>Healing. Caring. Serving.</p>
+            </div>
+
+        </header>
+
+
+        <!-- HOSPITAL BANNER -->
+        <section class="hospital-banner">
+
+            <img src="HospitalUpperExtend.png" alt="Hospital Building">
+
+        </section>
+
+        <!-- DECORATIVE RIBBON -->
+        <div class="hospital-ribbon">
+            <svg viewBox="-400 0 1250 250" preserveAspectRatio="none"
+                xmlns="http://www.w3.org/2000/svg">
+
+                <defs>
+                    <linearGradient id="goldRibbon" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#FEEFC6"/>
+                        <stop offset="100%" stop-color="#F6C45E"/>
+                    </linearGradient>
+                </defs>
+
+                <!-- Light cream wave -->
+                <path d="M-400 115
+                        C-250 35 -100 70 100 135
+                        C350 175 650 125 850 0
+                        L850 250
+                        L-400 250 Z"
+                    fill="#dcefcf"/>
+
+                <!-- Light green wave -->
+                <path d="M-400 95
+                        C-250 15 -100 60 115 125
+                        C400 165 650 105 850 0
+                        L850 190
+                        C650 245 400 180 150 150
+                        C-100 120 -250 130 -400 220 Z"
+                    fill="#008044"/>
+
+                <!-- Medium green wave -->
+                <path d="M-400 95
+                        C-250 25 -100 65 110 125
+                        C400 160 650 115 850 0
+                        L850 125
+                        C650 205 400 170 150 140
+                        C-100 105 -250 115 -400 200 Z"
+                    fill="#006b3b"/>
+
+                <!-- Dark green flowing ribbon -->
+                <path d="M-400 95
+                        C-250 20 -100 55 110 125
+                        C400 175 650 160 850 55
+                        L850 115
+                        C650 215 400 190 150 145
+                        C-100 105 -250 110 -400 180 Z"
+                    fill="#004d2b"/>
+
+                <!-- Golden ribbon accent -->
+                <path d="M-400 112
+                        C-250 42 -100 70 110 135
+                        C400 180 650 145 850 35"
+                    fill="none"
+                    stroke="url(#goldRibbon)"
+                    stroke-width="10"
+                    stroke-linecap="round"/>
+
+                <!-- Bottom flowing wave ribbon - dark green, sharp upward tip -->
+                <path d="M-400 220
+                        C-250 165 -100 155 100 180
+                        C300 205 500 225 680 195
+                        C780 175 830 155 850 150
+                        C820 195 780 215 680 225
+                        C500 255 300 235 100 220
+                        C-100 200 -250 215 -400 245
+                        Z"
+                    fill="#004d2b"/>
+
+            </svg>
+        </div>
+
+        <!-- QUEUE INFORMATION -->
+        <section class="queue-information">
+
+            <div class="date-time">
+
+                <p id="current-date">Mon, Nov 30, 2026</p>
+
+                <h2 id="current-time">07:00 PM</h2>
+
+            </div>
+
+            <div class="queue-display">
+
+                <h3>QUEUING DISPLAY</h3>
+
+                <h1>A-017</h1>
+
+                <p>Now Serving</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- NAVIGATION MENU -->
+        <section class="navigation-menu">
+
+            <!-- ABOUT OUR HOSPITAL -->
+            <button class="menu-button" onclick="openPage('hospital.html')">
+                <img src="Hospital_Icon.png" class="menu-icon" alt="Hospital">
+                <span>About Our Hospital</span>
+            </button>
+
+            <!-- FIND YOUR WAY -->
+            <button class="menu-button" onclick="openPage('map.html')">
+                <img src="Maps_Icon.png" class="menu-icon" alt="Maps">
+                <span>Find Your Way</span>
+            </button>
+
+            <!-- PATIENT QUEUE -->
+            <button class="menu-button" onclick="openPage('queuing.html')">
+                <img src="People_Icon.png" class="menu-icon" alt="People">
+                <span>Patient Queue</span>
+            </button>
+
+            <!-- HELP & INQUIRIES -->
+            <button class="menu-button" onclick="openPage('faq.html')">
+                <img src="GeneralInquiry_Icon.png" class="menu-icon" alt="Inquiry">
+                <span>Help &amp; Inquiries</span>
+            </button>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="hospital-footer">
+
+            <p>Together for a Healthier Tomorrow</p>
+
+        </footer>
+
+    </main>
+
+    <!-- Feature popup: keeps the homepage underneath and opens each feature in place. -->
+    <section class="feature-modal" id="feature-modal" role="dialog" aria-modal="true" aria-labelledby="feature-modal-title" aria-hidden="true" hidden>
+        <div class="feature-modal-backdrop" data-close-feature></div>
+        <div class="feature-modal-window" role="document">
+            <header class="feature-modal-header">
+                <button class="feature-back-button" id="feature-back-button" type="button" aria-label="Return to the homepage">
+                    <span aria-hidden="true">←</span><span>Back to home</span>
+                </button>
+                <div class="feature-modal-heading">
+                    <span class="feature-modal-kicker">Christ the Saviour Medical Center</span>
+                    <h2 id="feature-modal-title">Hospital Information</h2>
+                </div>
+                <span class="feature-modal-mark" aria-hidden="true">✦</span>
+            </header>
+            <div class="feature-modal-content">
+                <iframe id="feature-frame" title="Kiosk feature" src="about:blank"></iframe>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
